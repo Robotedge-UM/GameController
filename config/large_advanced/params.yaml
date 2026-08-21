@@ -34,7 +34,7 @@ penalties:
     incremental: false
   pickedUp:
     duration:
-      secs: 45
+      secs: 15
       nanos: 0
     incremental: false
   ballHolding:
@@ -92,14 +92,14 @@ setPlays:
       nanos: 0
   directFreeKick:
     duration:
-      secs: 45
+      secs: 25
       nanos: 0
     readyDuration:
       secs: 0
       nanos: 0
   indirectFreeKick:
     duration:
-      secs: 45
+      secs: 25
       nanos: 0
     readyDuration:
       secs: 0
@@ -113,21 +113,21 @@ setPlays:
       nanos: 0
   throwIn:
     duration:
-      secs: 45
+      secs: 25
       nanos: 0
     readyDuration:
       secs: 0
       nanos: 0
   goalKick:
     duration:
-      secs: 45
+      secs: 25
       nanos: 0
     readyDuration:
       secs: 0
       nanos: 0
   cornerKick:
     duration:
-      secs: 45
+      secs: 25
       nanos: 0
     readyDuration:
       secs: 0
@@ -148,7 +148,7 @@ timeoutsPerTeam: 1
 refereeTimeoutDuration:
   secs: 600
   nanos: 0
-messagesPerTeam: 12000
+messagesPerTeam: 60000
 messagesPerTeamPerAdditionalMinute: 600
 messagesPerTeamPerExtraTime: 6000
 mercyRuleScoreDifference: 10

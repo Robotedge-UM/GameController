@@ -227,7 +227,7 @@
   fieldPlayerColors: [blue, white, yellow]
   goalkeeperColors: [blue, white, yellow]
 - name: Robotedge
-  number: 57
+  number: 131
   fieldPlayerColors: [red, blue, yellow, black, white, green, orange, purple, brown, gray]
   goalkeeperColors: [blue, yellow, black, white, green, orange, purple, brown, gray, red]
 - name: SJTU Cyber Shanhai
