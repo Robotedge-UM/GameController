@@ -2,6 +2,29 @@
 
 This is the GameController software for robot soccer games in the RoboCup Humanoid Soccer League.
 
+## Robotedge's copy
+
+This is a fork of the official
+[GameController](https://github.com/RoboCup-HumanoidSoccerLeague/GameController), with no change to its code. Two
+competitions, `large_foundation` (3 a side) and `large_advanced` (5 a side), have the rules of the matches we
+practise for, and team 57, Robotedge, can be chosen in them:
+
+| Setting | Official | Here |
+|---|---|---|
+| Timed penalties | 45 s (motion in set 15 s), some grow by 10 s | 15 s, none grows |
+| Direct and indirect free kick | 45 s | 25 s |
+| `delayAfterPlaying` | 10 s | 0 |
+| Team messages | 12000, and 600 for each added minute, 6000 for extra time | 60000, nothing added |
+
+Everything else is as official, and so are the other competitions. Run it, with `--interface` the network card of
+the robots' network:
+
+```bash
+cargo run -r -- --config-dir config --no-args-file --competition large_foundation --home-team 57 --away-team 31 --interface wlan0
+```
+
+At a competition the league runs its own GameController.
+
 ## Compilation
 
 ### Prerequisites
